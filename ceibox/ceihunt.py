@@ -333,7 +333,7 @@ with open("mstack.csv","r") as file:
 		mprofit.append(profit)
 		mstacklen += 1
 	if mstacklen > 1:
-		mstacklstmonth += int(line['Month'][-1])
+		mstacklstmonth += int(line['Month'])
 #automatic exporting at the beginning of the next month
 if currmonth - mstacklstmonth == 2:
 	exports2port(dat)
